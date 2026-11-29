@@ -1,0 +1,43 @@
+# Operating System Files
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# Editors & IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# Logs, Temporary & Backup Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Environment & Future Tooling (Safety Net)
+.env
+.env.local
+node_modules/
+dist/
+build/
