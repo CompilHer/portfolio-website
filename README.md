@@ -34,7 +34,7 @@ for progressive JavaScript enhancements and static cloud deployment.
 portfolio-website/
 ├── index.html                  # Main entry point
 ├── README.md                   # Project documentation
-├── LICENSE                     
+├── LICENSE                     # Open-source license
 ├── .gitignore                  # Version control exclusions
 │
 ├── pages/                      # Secondary HTML views
@@ -66,7 +66,7 @@ portfolio-website/
 
 * [x] Initialize industry-standard directory structure
 * [x] Configure `.gitignore` and project documentation
-* [ ] Define visual theme, typography, and content architecture
+* [x] Define visual theme, typography, and content architecture
 * [ ] Build semantic HTML5 layout and Bootstrap 5 grid sections
 * [ ] Implement custom CSS variables, styling, and mobile responsiveness
 
@@ -92,8 +92,8 @@ No build tools or package installation are required.
 
 2. **Launch the site:**
 
-   * Open `index.html` directly in any modern browser, **or**
-   * Use the **Live Server** extension in VS Code for automatic reload on save.
+   - Open `index.html` directly in any modern browser, **or**
+   - Use the **Live Server** extension in VS Code for automatic reload on save.
 
 ---
 
