@@ -1,0 +1,74 @@
+/* Responsive Refinements & Accessibility Media Queries */
+
+/* Tablet & Below (< 992px) */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding-top: 3rem;
+    padding-bottom: 2.25rem;
+  }
+
+  .section-block {
+    padding-block: 2.5rem;
+  }
+
+  .site-navbar .navbar-collapse {
+    padding-top: 0.75rem;
+    padding-bottom: 1rem;
+    border-top: 1px solid var(--border-subtle);
+    margin-top: 0.5rem;
+  }
+
+  .site-navbar .nav-link {
+    padding: 0.6rem 0.75rem;
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 767.98px) {
+  .container-portfolio {
+    padding-inline: 1rem;
+  }
+
+  .cta-banner {
+    padding: 1.5rem;
+  }
+
+  .surface-card {
+    padding: 1.25rem;
+  }
+
+  .code-card pre {
+    padding: 1rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Small Mobile (< 576px) */
+@media (max-width: 575.98px) {
+  .hero-actions .btn-accent,
+  .hero-actions .btn-surface {
+    width: 100%;
+  }
+
+  .filter-pill {
+    font-size: var(--fs-xs);
+    padding: 0.4rem 0.75rem;
+  }
+}
+
+/* Respect OS Reduced-Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .status-dot {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
