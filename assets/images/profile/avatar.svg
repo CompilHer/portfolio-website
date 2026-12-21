@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Aniket Aragkar geometric monogram avatar">
+  <style>
+    .canvas { fill: #131b2e; }
+    .ring { stroke: #243047; }
+    .hex { stroke: #60a5fa; fill: #0b1326; }
+    .node { fill: #60a5fa; }
+    .node-live { fill: #10b981; }
+    .mono-primary { stroke: #f1f5f9; }
+    .mono-accent { stroke: #60a5fa; }
+
+    @media (prefers-color-scheme: light) {
+      .canvas { fill: #f4ece8; }
+      .ring { stroke: #e7e5e4; }
+      .hex { stroke: #c2410c; fill: #ffffff; }
+      .node { fill: #c2410c; }
+      .node-live { fill: #059669; }
+      .mono-primary { stroke: #1c1917; }
+      .mono-accent { stroke: #c2410c; }
+    }
+  </style>
+
+  
+  <circle class="canvas" cx="64" cy="64" r="64" />
+  <circle class="ring" cx="64" cy="64" r="56" fill="none" stroke-width="2" stroke-dasharray="6 6" />
+
+  
+  <polygon class="hex" points="64,20 102,42 102,86 64,108 26,86 26,42" stroke-width="3.5" stroke-linejoin="round" />
+
+  
+  <circle class="node-live" cx="64" cy="20" r="4.5" />
+  <circle class="node" cx="26" cy="86" r="3.5" />
+  <circle class="node" cx="102" cy="86" r="3.5" />
+
+  
+  <g fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path class="mono-primary" d="M 38 79 L 49 48 L 60 79" />
+    <path class="mono-primary" d="M 41.5 69 L 56.5 69" />
+
+    
+    <path class="mono-accent" d="M 68 79 L 79 48 L 90 79" />
+    <path class="mono-accent" d="M 71.5 69 L 86.5 69" />
+  </g>
+</svg>
