@@ -217,11 +217,6 @@ main {
   color: var(--text-primary);
 }
 
-.btn-nav-resume {
-  padding: 0.42rem 0.9rem;
-  font-size: var(--fs-xs);
-}
-
 /* Hero & Profile.json Code Card  */
 
 .hero-section {

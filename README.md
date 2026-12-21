@@ -54,8 +54,7 @@ portfolio-website/
     ├── images/
     │   ├── profile/            # Profile photos / avatars
     │   └── projects/           # Project thumbnails & previews
-    ├── icons/                  # Favicon & custom SVGs
-    └── docs/                   # Downloadable resume (PDF)
+    └── icons/                  # Favicon & custom SVGs
 ```
 
 ---
@@ -67,8 +66,8 @@ portfolio-website/
 * [x] Initialize industry-standard directory structure
 * [x] Configure `.gitignore` and project documentation
 * [x] Define visual theme, typography, and content architecture
-* [ ] Build semantic HTML5 layout and Bootstrap 5 grid sections
-* [ ] Implement custom CSS variables, styling, and mobile responsiveness
+* [x] Build semantic HTML5 layout and Bootstrap 5 grid sections
+* [x] Implement custom CSS variables, styling, and mobile responsiveness
 
 ### Phase 2: Interactivity & Polish (Upcoming)
 
