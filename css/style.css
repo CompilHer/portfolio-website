@@ -685,3 +685,85 @@ main {
   font-size: 1.5rem;
   color: var(--accent-primary);
 }
+
+/* Phase 2: Theme Toggle, Project Search & Form Validation States */
+
+.btn-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.btn-theme-toggle:hover {
+  color: var(--accent-primary);
+  border-color: var(--border-strong);
+  background-color: var(--bg-surface-hover);
+}
+
+/* Live Project Search */
+.project-search-wrap {
+  position: relative;
+  max-width: 20rem;
+  width: 100%;
+}
+
+.project-search-wrap .search-icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.project-search-input {
+  padding-left: 2.35rem;
+}
+
+.is-search-hidden {
+  display: none !important;
+}
+
+/* Contact Form Live Validation */
+.field-error {
+  display: block;
+  min-height: 1.15rem;
+  margin-top: 0.3rem;
+  font-size: var(--fs-xs);
+  color: #ef4444;
+}
+
+.form-control-custom.is-invalid-custom {
+  border-color: #ef4444;
+}
+
+.form-control-custom.is-valid-custom {
+  border-color: var(--accent-status);
+}
+
+.form-status {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.form-status--success {
+  background-color: rgba(16, 185, 129, 0.12);
+  border-color: var(--accent-status);
+  color: var(--text-primary);
+}
+
+.form-status--error {
+  background-color: rgba(239, 68, 68, 0.12);
+  border-color: #ef4444;
+  color: var(--text-primary);
+}
