@@ -773,12 +773,7 @@ main {
 
 /* Phase 2.5: Immersive Micro-Interactions & 2026 UI/UX Upgrades */
 
-/* 1. Native Multi-Page Cross-Fade Transitions (Chrome, Edge, Safari) */
-@view-transition {
-  navigation: auto;
-}
-
-/* 2. Top Reading Progress Bar */
+/* 1. Top Reading Progress Bar */
 .scroll-progress {
   position: fixed;
   top: 0;
@@ -792,7 +787,7 @@ main {
   pointer-events: none;
 }
 
-/* 3. Subtle Blueprint Dot-Grid Backdrop (Hero) */
+/* 2. Subtle Blueprint Dot-Grid Backdrop (Hero) */
 .hero-blueprint {
   position: relative;
 }
@@ -818,7 +813,7 @@ main {
   z-index: -1;
 }
 
-/* 4. Linear-Style Cursor Spotlight on Cards (Desktop Pointer Devices Only) */
+/* 3. Linear-Style Cursor Spotlight on Cards (Desktop Pointer Devices Only) */
 .surface-card,
 .project-card,
 .gallery-card {
@@ -851,7 +846,7 @@ main {
   }
 }
 
-/* 5. Staggered Scroll Reveals (Progressive Enhancement) */
+/* 4. Staggered Scroll Reveals (Progressive Enhancement) */
 .reveal-ready {
   opacity: 0;
   transform: translateY(16px);
@@ -865,7 +860,7 @@ main {
   transform: translateY(0);
 }
 
-/* 6. Navbar Command Palette Trigger Button */
+/* 5. Navbar Command Palette Trigger Button */
 .btn-cmd-trigger {
   display: inline-flex;
   align-items: center;
@@ -901,7 +896,7 @@ main {
   color: var(--text-secondary);
 }
 
-/* 7. Global Ctrl+K / Cmd+K Command Palette (<dialog>) */
+/* 6. Global Ctrl+K / Cmd+K Command Palette (<dialog>) */
 .cmd-palette {
   width: min(560px, calc(100vw - 2rem));
   padding: 0;
@@ -999,7 +994,7 @@ main {
   color: var(--text-muted);
 }
 
-/* 8. Interactive Mini-CLI Bar inside Hero Code Card */
+/* 7. Interactive Mini-CLI Bar inside Hero Code Card */
 .cli-toolbar {
   border-top: 1px solid var(--border-subtle);
   background-color: var(--bg-input);
@@ -1062,7 +1057,7 @@ main {
   color: var(--text-muted);
 }
 
-/* 9. About Gallery Lightbox (<dialog>) */
+/* 8. About Gallery Lightbox (<dialog>) */
 .gallery-card {
   cursor: zoom-in;
 }
@@ -1101,7 +1096,7 @@ main {
   border-top: 1px solid var(--border-subtle);
 }
 
-/* Respect Reduced Motion */
+/* 9. Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   .reveal-ready {
     opacity: 1;
