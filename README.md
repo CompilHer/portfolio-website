@@ -1,19 +1,21 @@
 # Personal Portfolio Website
 
 A responsive, static personal portfolio built with semantic HTML5, modern CSS3,
-and Bootstrap 5. Designed with a clean, modular file architecture and prepared
-for progressive JavaScript enhancements and static cloud deployment.
+Bootstrap 5, and Vanilla JavaScript (ES6+). Designed with a modular file
+architecture, adaptive dark/light theming, WebP asset optimization, and static
+cloud deployment readiness.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Pre--Deployment-blue?style=flat)
 
 ---
 
 ## Live Demo
 
-* **Production URL:** _Pending deployment (GitHub Pages)_
+- **Production URL:** _Pending deployment (GitHub Pages)_
 
 ---
 
@@ -24,7 +26,7 @@ for progressive JavaScript enhancements and static cloud deployment.
 | **Structure** | HTML5 (Semantic Markup) | Active |
 | **Styling** | CSS3 (Custom Properties, Flexbox, Grid) | Active |
 | **UI Framework** | Bootstrap 5 (via CDN) | Active |
-| **Interactivity** | Vanilla JavaScript (ES6+) | Planned (Phase 2) |
+| **Interactivity** | Vanilla JavaScript (ES6+) | Active |
 
 ---
 
@@ -43,18 +45,19 @@ portfolio-website/
 │   └── contact.html
 │
 ├── css/                        # Custom stylesheets
-│   ├── variables.css           # Design tokens (colors, typography, spacing)
-│   ├── style.css               # Core styles & Bootstrap overrides
+│   ├── variables.css           # Design tokens (Slate Dark & Warm Editorial Light)
+│   ├── style.css               # Core styles, Bootstrap overrides & CSS filters
 │   └── responsive.css          # Custom breakpoint refinements
 │
-├── js/                         # JavaScript modules (Phase 2)
-│   └── main.js
+├── js/                         # JavaScript modules
+│   └── main.js                 # Theme switcher, project search, form validation & copy-email
 │
-└── assets/                     # Static media & documents
+└── assets/                     # Static media & icons
     ├── images/
-    │   ├── profile/            # Profile photos / avatars
-    │   └── projects/           # Project thumbnails & previews
-    └── icons/                  # Favicon & custom SVGs
+    │   ├── gallery/            # Event & hardware bench photography (WebP)
+    │   ├── profile/            # Adaptive SVG monogram avatar
+    │   └── projects/           # Project thumbnails & previews (WebP)
+    └── icons/                  # Adaptive SVG terminal favicon
 ```
 
 ---
@@ -63,18 +66,18 @@ portfolio-website/
 
 ### Phase 1: Core Architecture & Responsive UI
 
-* [x] Initialize industry-standard directory structure
-* [x] Configure `.gitignore` and project documentation
-* [x] Define visual theme, typography, and content architecture
-* [x] Build semantic HTML5 layout and Bootstrap 5 grid sections
-* [x] Implement custom CSS variables, styling, and mobile responsiveness
+- [x] Initialize industry-standard directory structure
+- [x] Configure `.gitignore` and project documentation
+- [x] Define visual theme, typography, and content architecture
+- [x] Build semantic HTML5 layout and Bootstrap 5 grid sections
+- [x] Implement custom CSS variables, styling, and mobile responsiveness
 
-### Phase 2: Interactivity & Polish (Upcoming)
+### Phase 2: Interactivity & Polish
 
-* [ ] Add interactive features in `js/main.js` (theme toggle, filtering, form validation)
-* [ ] Optimize image assets (WebP conversion, lazy loading)
-* [ ] Run Lighthouse accessibility, SEO, and performance audits
-* [ ] Deploy to static hosting and attach live preview screenshots
+- [x] Add interactive features in `js/main.js` (theme toggle, live search, form validation, copy-email)
+- [x] Optimize image assets (WebP conversion, lazy loading, LCP priority)
+- [ ] Run Lighthouse accessibility, SEO, and performance audits
+- [ ] Deploy to static hosting and attach live preview screenshots
 
 ---
 
@@ -98,11 +101,11 @@ No build tools or package installation are required.
 
 ## Author
 
-Aniket Aragkar
+**Aniket Aragkar**
 
-* GitHub: [@CompilHer](https://github.com/CompilHer)
-* LinkedIn: [Aniket Aragkar](https://www.linkedin.com/in/aniket-aragkar/)
-* Email: [ani.aragkar@gmail.com](mailto:ani.aragkar@gmail.com)
+- GitHub: [@CompilHer](https://github.com/CompilHer)
+- LinkedIn: [Aniket Aragkar](https://www.linkedin.com/in/aniket-aragkar/)
+- Email: [ani.aragkar@gmail.com](mailto:ani.aragkar@gmail.com)
 
 ---
 
