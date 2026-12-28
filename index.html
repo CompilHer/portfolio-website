@@ -74,7 +74,7 @@
                     <span class="material-symbols-outlined">menu</span>
                     </button>
 
-                    <!-- Center Links + Right Resume CTA -->
+                    <!-- Navigation Links & Utility Controls -->
                     <div class="collapse navbar-collapse" id="primaryNav">
                         <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0 gap-lg-1">
                             <li class="nav-item">
@@ -90,7 +90,18 @@
                             <a class="nav-link" href="pages/contact.html">Contact</a>
                             </li>
                         </ul>
-                        <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+                        <div class="d-flex align-items-center gap-2 ms-lg-3 mt-2 mt-lg-0">
+                            <button
+                                type="button"
+                                id="cmd-palette-trigger"
+                                class="btn-cmd-trigger"
+                                aria-label="Open quick command palette"
+                            >
+                                <span class="material-symbols-outlined" style="font-size: 1rem;" aria-hidden="true">search</span>
+                                <span class="d-none d-sm-inline">Search</span>
+                                <kbd class="cmd-kbd">Ctrl K</kbd>
+                            </button>
+
                             <button
                                 type="button"
                                 id="theme-toggle"
@@ -110,7 +121,7 @@
             <div class="container-portfolio">
 
                 <!-- Split Hero Section -->
-                <section class="hero-section" aria-labelledby="hero-heading">
+                <section class="hero-section hero-blueprint" aria-labelledby="hero-heading">
                     <div class="row g-5 align-items-center">
                 
                         <!-- Left: Identity & CTAs -->
@@ -143,23 +154,46 @@
                         <div class="col-lg-5">
                             <div class="code-card">
                                 <div class="code-card-header">
-                                    <span>profile.json</span>
+                                    <span id="cli-filename">profile.json</span>
                                     <span class="d-inline-flex align-items-center gap-1">
-                                        <span class="material-symbols-outlined" style="font-size: 0.9rem;" aria-hidden="true">location_on</span>
-                                        Navi Mumbai, IN
+                                    <span class="material-symbols-outlined" style="font-size: 0.9rem;" aria-hidden="true">location_on</span>
+                                    Navi Mumbai, IN
                                     </span>
                                 </div>
-                                <pre><code>{
-    <span class="code-key">"name"</span>: <span class="code-str">"Aniket Aragkar"</span>,
-    <span class="code-key">"handle"</span>: <span class="code-str">"@CompilHer"</span>,
-    <span class="code-key">"education"</span>: <span class="code-str">"B.E. IT · SCOE (2028)"</span>,
-    <span class="code-key">"focus"</span>: [
-        <span class="code-str">"Edge IoT (ESP32 / FreeRTOS)"</span>,
-        <span class="code-str">"Android (Kotlin / Compose)"</span>,
-        <span class="code-str">"DevSecOps (AWS / K3s / Terraform)"</span>
-    ],
-        <span class="code-key">"live_pilot"</span>: <span class="code-status">"Synapse (150+ Lab Users)"</span>
-    }</code></pre>
+
+  <pre><code id="cli-output">{
+  <span class="code-key">"name"</span>: <span class="code-str">"Aniket Aragkar"</span>,
+  <span class="code-key">"handle"</span>: <span class="code-str">"@CompilHer"</span>,
+  <span class="code-key">"education"</span>: <span class="code-str">"B.E. IT · SCOE (2028)"</span>,
+  <span class="code-key">"focus"</span>: [
+    <span class="code-str">"Edge IoT (ESP32 / FreeRTOS)"</span>,
+    <span class="code-str">"Android (Kotlin / Compose)"</span>,
+    <span class="code-str">"DevSecOps (AWS / K3s / Terraform)"</span>
+  ],
+  <span class="code-key">"live_pilot"</span>: <span class="code-status">"Synapse (150+ Lab Users)"</span>
+}</code></pre>
+
+                                <!-- Interactive Mini-CLI Bar -->
+                                <div class="cli-toolbar">
+                                    <div class="cli-chips" aria-label="Quick terminal commands">
+                                    <button type="button" class="cli-chip" data-cmd="whoami">whoami</button>
+                                    <button type="button" class="cli-chip" data-cmd="projects">projects</button>
+                                    <button type="button" class="cli-chip" data-cmd="stack">stack</button>
+                                    <button type="button" class="cli-chip" data-cmd="theme">theme</button>
+                                    <button type="button" class="cli-chip" data-cmd="profile">profile.json</button>
+                                    </div>
+                                    <div class="cli-input-row">
+                                    <label for="cli-input" class="cli-prompt">compilher@scoe:~$</label>
+                                    <input
+                                        type="text"
+                                        id="cli-input"
+                                        class="cli-input"
+                                        placeholder="type 'help' &amp; press Enter..."
+                                        autocomplete="off"
+                                        spellcheck="false"
+                                    >
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -324,7 +358,7 @@
                                             <span class="tech-pill">Grafana</span>
                                         </div>
                                         <div class="project-links">
-                                            <a href="https://github.com/CompilHer" target="_blank" rel="noopener noreferrer" class="link-primary-action">
+                                            <a href="https://github.com/CompilHer/spring-petclinic" target="_blank" rel="noopener noreferrer" class="link-primary-action">
                                                 <span>GitHub</span>
                                                 <span class="material-symbols-outlined" aria-hidden="true">code</span>
                                             </a>

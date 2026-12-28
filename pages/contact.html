@@ -105,7 +105,18 @@
                 </a>
               </li>
             </ul>
-            <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+            <div class="d-flex align-items-center gap-2 ms-lg-3 mt-2 mt-lg-0">
+              <button
+                type="button"
+                id="cmd-palette-trigger"
+                class="btn-cmd-trigger"
+                aria-label="Open quick command palette"
+              >
+                <span class="material-symbols-outlined" style="font-size: 1rem;" aria-hidden="true">search</span>
+                <span class="d-none d-sm-inline">Search</span>
+                <kbd class="cmd-kbd">Ctrl K</kbd>
+              </button>
+
               <button
                 type="button"
                 id="theme-toggle"
@@ -319,10 +330,11 @@
                   id="contact-form"
                   action="https://formspree.io/f/mbgyplok"
                   method="POST"
-                  enctype="text/plain"
                   novalidate
                   class="d-flex flex-column gap-4"
                 >
+                  <!-- Optional Formspree spam honeypot -->
+                  <input type="text" name="_gotcha" class="d-none" tabindex="-1" autocomplete="off" />
                   <div class="row g-3">
                     <div class="col-sm-6">
                       <label
@@ -438,11 +450,8 @@
                   <div
                     class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 pt-1"
                   >
-                    <small
-                      style="font-size: var(--fs-xs); color: var(--text-muted)"
-                    >
-                      Uses native mail client until backend/Fetch API
-                      integration in Phase 2.
+                    <small style="font-size: var(--fs-xs); color: var(--text-muted)">
+                      Delivered directly to my inbox · Typical response &lt; 24 hrs.
                     </small>
                     <button type="submit" id="submit-btn" class="btn-accent">
                       <span>Send Message</span>
