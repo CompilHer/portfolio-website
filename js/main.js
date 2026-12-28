@@ -695,15 +695,13 @@ function initGalleryLightbox() {
   };
 
   galleryCards.forEach((card) => {
-    card.setAttribute("tabindex", "0");
-    card.setAttribute("role", "button");
-    card.addEventListener("click", () => openCard(card));
-    card.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        openCard(card);
-      }
-    });
+    const title = card.querySelector("strong")?.textContent?.trim() || "event photo";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-trigger-btn";
+    btn.setAttribute("aria-label", `Inspect photo: ${title}`);
+    btn.addEventListener("click", () => openCard(card));
+    card.appendChild(btn);
   });
 
   closeBtn.addEventListener("click", () => dialog.close());

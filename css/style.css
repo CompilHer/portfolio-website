@@ -1203,18 +1203,26 @@ body.has-ambient-grid .hero-blueprint::before {
   left: -1px;
   width: 2px;
   height: 100%;
-  background: linear-gradient(180deg, var(--accent-primary), var(--accent-status));
+  background: linear-gradient(
+    180deg,
+    var(--accent-primary),
+    var(--accent-status)
+  );
   transform-origin: top center;
   transform: scaleY(0);
   pointer-events: none;
 }
 
 .timeline-dot {
-  transition: transform 280ms ease, box-shadow 280ms ease;
+  transition:
+    transform 280ms ease,
+    box-shadow 280ms ease;
 }
 
 .timeline-item.is-visible .timeline-dot:not(.timeline-dot--muted) {
-  box-shadow: 0 0 0 4px var(--bg-canvas), 0 0 12px var(--accent-primary);
+  box-shadow:
+    0 0 0 4px var(--bg-canvas),
+    0 0 12px var(--accent-primary);
 }
 
 /* Respect Reduced Motion Strictly */
@@ -1233,4 +1241,16 @@ body.has-ambient-grid .hero-blueprint::before {
   .timeline-progress {
     transform: scaleY(1) !important;
   }
+}
+
+.gallery-trigger-btn {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: zoom-in;
+  z-index: 2;
 }
