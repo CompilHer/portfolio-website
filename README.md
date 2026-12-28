@@ -117,7 +117,7 @@ No build tools, bundlers, or package installation are required.
 1. **Clone the repository:**
 
    ```bash
-   git clone [https://github.com/CompilHer/portfolio-website.git](https://github.com/CompilHer/portfolio-website.git)
+   git clone https://github.com/CompilHer/portfolio-website.git
    cd portfolio-website
    ```
 
